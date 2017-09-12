@@ -29,12 +29,12 @@ OS には Raspbian jessie を採用しています。
 * 3gpi-utils  
   3GPi を動作させるためのツール群を提供します。  
   詳細はリンク先をご覧ください。  
-  [3gpi-utils](../../3gpi-utils/tree/1.x)  
+  [3gpi-utils](../../3gpi-utils/tree/v1.0.2)  
 
 * 3gpi-network-manager  
   3GPi でネットワーク接続を行うための設定ファイルを提供します。   
   詳細はリンク先をご覧ください。  
-  [3gpi-network-manager](../../3gpi-network-manager/tree/1.x)  
+  [3gpi-network-manager](../../3gpi-network-manager/tree/v1.0.1)  
 
 ## 3. インターフェース  
 OS から利用可能な 3GPi のデバイスインターフェースは以下の通りです。  
