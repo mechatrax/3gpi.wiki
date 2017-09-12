@@ -24,12 +24,12 @@ OS には Raspbian jessie を採用しています。
 * 3gpi-utils  
   3GPi を動作させるためのツール群を提供します。  
   詳細はリンク先をご覧ください。  
-  [3gpi-utils](../../3gpi-utils/tree/0.x)  
+  [3gpi-utils](../../3gpi-utils/tree/v0.5-1)  
 
 * 3gpi-network-manager  
   3GPi でネットワーク接続を行うための設定ファイルを提供します。   
   詳細はリンク先をご覧ください。  
-  [3gpi-network-manager](../../3gpi-network-manager/tree/0.x)  
+  [3gpi-network-manager](../../3gpi-network-manager/tree/v0.2-1)  
 
 * 3gpi-archive-keyring  
   3GPi の debian パッケージを提供するリポジトリの署名を提供します。  
